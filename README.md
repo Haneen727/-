@@ -139,9 +139,6 @@ flowchart TD
 ## 13. ملفات المستودع
 
 - `README.md`
-- `screen-rooms.png` و`screen-bookings.png` و`screen-coordinator.png`
-- `capstone.html` والملفات المذكورة فيه
-- `my_productivity_kit.xlsx`
 
 ## روابط
 
